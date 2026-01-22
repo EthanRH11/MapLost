@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             MapLostTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Ethan",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
